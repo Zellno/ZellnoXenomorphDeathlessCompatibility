@@ -1,0 +1,43 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ModMetaData>
+    <name>Zellno Xenomorph Deathless Compatibility</name>
+    <author>Zellno</author>
+    <packageId>Zellno.XenomorphDeathlessCompatibility</packageId>
+    <modVersion>0.1.0-alpha</modVersion>
+    <supportedVersions>
+        <li>1.7</li>
+    </supportedVersions>
+    <modDependencies>
+        <li>
+            <packageId>brrainz.harmony</packageId>
+            <displayName>Harmony</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=2009463077</steamWorkshopUrl>
+        </li>
+        <li>
+            <packageId>Ludeon.RimWorld.Biotech</packageId>
+            <displayName>Biotech</displayName>
+        </li>
+        <li>
+            <packageId>Sinet.AlienXenomorphs</packageId>
+            <displayName>Alien: Xenomorphs</displayName>
+            <steamWorkshopUrl>https://steamcommunity.com/sharedfiles/filedetails/?id=3833622650</steamWorkshopUrl>
+        </li>
+    </modDependencies>
+    <loadAfter>
+        <li>brrainz.harmony</li>
+        <li>Ludeon.RimWorld.Biotech</li>
+        <li>Sinet.AlienXenomorphs</li>
+    </loadAfter>
+    <description>
+Independent compatibility patch intended to preserve
+vanilla Biotech Deathless protection during xenomorph
+chestburster emergence.
+
+The patch aims to preserve the original birth mechanics,
+host genetic adaptations and burst wound severity.
+
+Experimental version. Gameplay validation pending.
+
+Requires Harmony, Biotech and Alien: Xenomorphs.
+    </description>
+</ModMetaData>

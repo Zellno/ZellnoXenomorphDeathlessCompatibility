@@ -1,0 +1,37 @@
+# Deny everything by default.
+*
+
+# Repository metadata and documentation.
+!/.gitignore
+!/README.md
+!/CHANGELOG.md
+!/LICENSE
+!/THIRD_PARTY_NOTICES.md
+!/LoadFolders.xml
+
+# Original mod metadata.
+!/About/
+/About/*
+!/About/About.xml
+!/About/Preview.png
+
+# Original source code.
+!/Source/
+/Source/*
+!/Source/DeathlessCompatibility.cs
+!/Source/ZellnoXenomorphDeathlessCompatibility.csproj
+
+# Validated release assembly.
+!/1.7/
+/1.7/*
+!/1.7/Assemblies/
+/1.7/Assemblies/*
+!/1.7/Assemblies/ZellnoXenomorphDeathlessCompatibility.dll
+
+# Private research and generated files.
+/Backups/
+/Build/
+/Docs/
+/Tests/
+/Source/bin/
+/Source/obj/
