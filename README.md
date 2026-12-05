@@ -59,27 +59,34 @@ directory, enable it and restart the game.
 
 ## Gameplay validation
 
-The Nostromo scenario was used for testing.
+Validated on RimWorld 1.7 using the Nostromo
+scenario on December 5, 2026.
 
-Without the compatibility patch, two genetically
-Deathless hosts died following xenomorph emergence.
+| Scenario | Result |
+| --- | --- |
+| Deathless host without patch | Two hosts died |
+| Deathless host Anna with patch | Survived |
+| Deathless host Jay with patch | Survived |
+| Ordinary human host Sunshine | Died as expected |
+| Regeneration coma | Confirmed |
+| Full recovery after coma | Confirmed with Anna |
+| Save and reload | Passed |
+| Xenomorph emergence | Preserved |
+| Host DNA adaptations | Preserved |
 
-With the patch enabled, a Deathless host without
-the Deathrest gene survived, entered regeneration
-coma and subsequently recovered to full health.
+Runtime logs confirmed successful interception
+for Anna and Jay in separate game sessions.
 
-Xenomorph emergence and host DNA adaptations
-were preserved.
-
-Runtime logs confirmed that the compatibility
-patch intercepted the forced death call.
+No matching ZXDC or Harmony errors were found
+during the final targeted log audit.
 
 ## Limitations
 
 - Experimental alpha release.
 - Off-map emergence is intentionally unchanged.
 - Does not resurrect previously killed hosts.
-- Additional regression testing is pending.
+- Deathless combined with Deathrest is untested.
+- Chestburst involving a destroyed brain is untested.
 - Future Alien updates may require compatibility
   adjustments.
 

@@ -15,14 +15,21 @@
 
 - RimWorld 1.7.
 - .NET 10 compilation without errors or warnings.
-- Harmony initialization.
+- Harmony initialization in separate game sessions.
 - Successful xenomorph emergence.
 - Host DNA adaptation inheritance.
-- Deathless host survival without Deathrest.
-- Regeneration coma and full health recovery.
+- Deathless host survival without Deathrest:
+  Anna and Jay.
+- Ordinary human host death: Sunshine.
+- Regeneration coma.
+- Full health recovery: Anna.
+- Save and reload.
+- Runtime protection confirmed in logs.
+- Distribution and installed DLL integrity.
 
 ### Limitations
 
 - Off-map emergence remains unchanged.
-- Additional regression tests are pending.
+- Deathless combined with Deathrest is untested.
+- Chestburst involving a destroyed brain is untested.
 - Previously deceased hosts are not restored.

@@ -36,7 +36,11 @@ chestburster emergence.
 The patch aims to preserve the original birth mechanics,
 host genetic adaptations and burst wound severity.
 
-Experimental version. Gameplay validation pending.
+Experimental alpha version.
+Deathless survival validated with two hosts.
+Normal human death, regeneration coma, full recovery
+and save/reload have been validated.
+Deathrest and destroyed-brain scenarios remain untested.
 
 Requires Harmony, Biotech and Alien: Xenomorphs.
     </description>
