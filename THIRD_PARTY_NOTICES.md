@@ -43,3 +43,17 @@ All third-party rights remain with their
 respective rights holders.
 
 No endorsement or affiliation is claimed.
+
+## Ludeon Studios Disclaimer
+
+Portions of the materials used to create this content / mod are trademarks and / or copyrighted works of Ludeon Studios Inc. All rights reserved by Ludeon. This content / mod is not official and is not endorsed by Ludeon.
+
+The original compatibility code is licensed under MIT.
+This RimWorld mod is distributed free of charge.
+Distribution and use remain subject to the applicable
+RimWorld EULA and third-party rights.
+Commercial exploitation of the RimWorld mod requires
+prior written consent from Ludeon.
+
+RimWorld EULA:
+https://rimworldgame.com/eula/
